@@ -1,4 +1,8 @@
 # Emberfall Vale
+![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)
+![rank](https://make.fun/badge/best-open-world-game-20261224-0000/mouwendi520158168-art/emberfall-vale/rank.svg)
+![reward](https://make.fun/badge/best-open-world-game-20261224-0000/mouwendi520158168-art/emberfall-vale/reward.svg)
+[make.fun bounty](https://make.fun/bounty/best-open-world-game-20261224-0000)
 
 An original open-world browser game for the make.fun bounty "Make the best open world game".
 
